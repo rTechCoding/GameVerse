@@ -22,7 +22,7 @@ class App {
       window.confettiCannon.init(confettiCanvas);
     }
 
-    // Apply saved settings
+    // Apply Saved Settings
     const settings = window.gameStorage.getSettings();
     this.applyTheme(settings.theme || 'light');
     this.applyFrameMode(settings.frameMode || 'mobile');
