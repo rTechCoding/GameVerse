@@ -56,7 +56,7 @@ class PieceGuideEngine {
               { r: 0, c: 1, type: 'step', desc: 'Step 3' }
             ],
             animPath: [{ r: 3, c: 1 }, { r: 2, c: 1 }, { r: 1, c: 1 }, { r: 0, c: 1 }, { r: 3, c: 1 }]
-          },
+          }, 
           KILL_CAPTURE: {
             key: 'KILL_CAPTURE',
             name: 'Kill & Extra Turn (गोटी काटना व बोनस)',
