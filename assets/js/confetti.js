@@ -48,7 +48,7 @@ class ConfettiCannon {
 
     if (this.animationId) cancelAnimationFrame(this.animationId);
     const startTime = performance.now();
-
+ 
     const render = (now) => {
       const elapsed = now - startTime;
       this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
