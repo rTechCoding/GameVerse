@@ -18,7 +18,7 @@ const PIECE_SVGS = {
   k: `<svg viewBox="0 0 45 45"><g fill="none" fill-rule="evenodd" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m 22.5,11.63 v 6 M 20,13 h 5" stroke="#f8fafc" stroke-linejoin="miter"/><path d="m 22.5,25 c 0,0 4.5,-7.5 3,-10.5 0,0 -1,-2.5 -3,-2.5 -2,0 -3,2.5 -3,2.5 -1.5,3 3,10.5 3,10.5" fill="#0f172a" stroke-linecap="butt" stroke-linejoin="miter"/><path d="m 11.5,37 c 5.5,3.5 15.5,3.5 21,0 v -7 c 0,0 9,-4.5 6,-10.5 -4,-1 -6,2 -6,2 0,0 -2.5,-3 -5.5,-3 -3,0 -5.5,3 -5.5,3 0,0 -2,-3 -5.5,-3 -3,0 -5.5,3 -5.5,3 0,0 -2,-3 -6,-2 -3,6 6,10.5 6,10.5 v 7 z" fill="#0f172a"/><path d="m 11.5,30 c 5.5,-3 15.5,-3 21,0 M 11.5,33.5 c 5.5,-3 15.5,-3 21,0 M 11.5,37 c 5.5,-3 15.5,-3 21,0" stroke="#94a3b8" stroke-width="1.2"/></g></svg>`
 };
 window.PIECE_SVGS = PIECE_SVGS;
-
+ 
 const PIECE_VALUES = {
   p: 100, n: 320, b: 330, r: 500, q: 900, k: 20000,
   P: 100, N: 320, B: 330, R: 500, Q: 900, K: 20000
