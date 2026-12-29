@@ -87,7 +87,7 @@ class MultiplayerManager {
       console.warn('BroadcastChannel not supported, using storage fallback', e);
     }
 
-    // Fallback cross-tab localStorage event listener (for same-browser testing)
+    // Fallback cross-tab localStorage event listener (For Same-Browser Testing)
     window.addEventListener('storage', (e) => {
       if (e.key === 'playsphere_remote_action' && e.newValue) {
         try {
