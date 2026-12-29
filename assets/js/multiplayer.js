@@ -4,7 +4,6 @@
  * Real-time cross-device synchronization via webRTC (PeerJS with Google STUN)
  * with BroadcastChannel & LocalStorage Fallback. 
  */
- 
 class MultiplayerManager {
   constructor() {
     this.isHost = false;
