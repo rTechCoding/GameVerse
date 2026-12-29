@@ -90,7 +90,7 @@ class GameStorage {
     }
     return this.getDefaultData();
   }
-
+ 
   save() {
     try {
       localStorage.setItem(this.STORAGE_KEY, JSON.stringify(this.data));
