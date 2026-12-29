@@ -1,6 +1,6 @@
 /**
  * Storage & Game Data Manager
- * Handles Persistent Profile, achievements, stats, leaderboard, and settings.
+ * Handles Persistent Profile, achievements, stats, leaderboard, and Settings.
  */ 
  
 class GameStorage {
