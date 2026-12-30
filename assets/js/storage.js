@@ -1,7 +1,7 @@
 /**
  * Storage & Game Data Manager
  * Handles Persistent Profile, achievements, stats, leaderboard, and settings.
- */ 
+ */
   
 class GameStorage {
   constructor() {
