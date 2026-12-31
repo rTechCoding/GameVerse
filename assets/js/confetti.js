@@ -1,5 +1,5 @@
 /**
- * Confetti Canvas Celebration engine 
+ * Confetti Canvas Celebration engine. 
  */
 
 class ConfettiCannon {
