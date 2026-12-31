@@ -1,5 +1,5 @@
 /**
- * PlaySphere Real-Time Multiplayer System with Custom Player Names
+ * PlaySphere Real-Time Multiplayer System with Custom Player names
  * Supports Shareable Game Links & 6-Character Game Codes.
  * Real-time cross-device synchronization via webRTC (PeerJS with Google STUN)
  * with BroadcastChannel & LocalStorage Fallback.
