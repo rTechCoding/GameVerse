@@ -1,5 +1,5 @@
 /**
- * Complete Chess Game Engine with Tournament UI & Real-Time Multiplayer Room Sync
+ * Complete Chess Game Engine with Tournament UI & Real-Time Multiplayer room Sync
  */
    
 const PIECE_SVGS = { 
